@@ -13,7 +13,7 @@ The main element is copper (Cu, 29), is the typical item in the steampunk worl b
 Infact the copper is very resistant to erosion, so it can last long period of time. 
 In nature, metals are generally present in form of compounds, those one are embedded in rocks or minerals, called metallic minerals.
 The most common for copper extraction is malachite.
-()[https://i.ibb.co/9NYNHq4/Malachite-Rough-580x.jpg]
+[](https://i.ibb.co/9NYNHq4/Malachite-Rough-580x.jpg)
 Due to its color for the player will be easier to recognize it and being essentialy a rock, also the extraction will be more simple.
 it can be bound with many others metal alloys (bronze, brass, zinc)
 
